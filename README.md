@@ -65,12 +65,12 @@ gh pr create \
 ```
 
 ### Option B: GitHub Web UI
-1. Go to https://github.com/marvelousufelix/windedly
+1. Go to https://github.com/greatKhalifa-code/windedly
 2. Click "Compare & pull request" (appears after push)
 3. Copy-paste content from `shop-api/PR-NOTES.md` into the PR description
 4. Submit
 
-**PR URL will be:** `https://github.com/marvelousufelix/windedly/pull/<number>`
+**PR URL will be:** `https://github.com/greatKhalifa-code/windedly/pull/<number>`
 
 ---
 
